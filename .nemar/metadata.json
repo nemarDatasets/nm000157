@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "BigP3BCI Study B — 6x6 checkerboard, multi-session (19 healthy subjects)",
-  "description": "This dataset is Study B of bigP3BCI, a large open P300-based brain-computer interface collection (about 267 participants across 20 studies, using 6x6 or 9x8 character grids). Study B contains 16-channel EEG recorded at 256 Hz from 19 participants, each across 8 sessions, while they used a 6x6 checkerboard character-grid speller with target and non-target flashes. The source README for this record lists the population as ALS patients, although the dataset title says 'healthy subjects'; this discrepancy is inherited from the source metadata and is not resolved here. The data are annotated with HED tags and organized in BIDS format via MOABB for machine-learning-ready P300 speller research.",
-  "methods_description": "EEG was recorded with a g.USBamp (g.tec) amplifier using 16 channels in a standard 10-20 montage at 256 Hz. Participants used a P300 speller on a 6x6 checkerboard grid with online feedback in a laboratory. Events are coded as Target and NonTarget over a 0-1.0 s trial interval, with a calibration-then-test design.",
+  "description": "This dataset contains P300 speller brain-computer interface EEG recordings from Study B of the bigP3BCI collection. Nineteen participants completed eight sessions each using a 6x6 checkerboard character grid. Sixteen EEG channels were recorded at 256 Hz with a g.USBamp amplifier, with target and non-target flash events annotated using HED. This is a BIDS derivative converted with MOABB from the PhysioNet bigP3BCI release.",
+  "methods_description": "EEG was recorded from 16 channels (standard 10-20 montage) at 256 Hz using a g.USBamp (g.tec) amplifier, with 60 Hz line frequency. Participants performed a visual P300 speller task on a 6x6 checkerboard grid with online feedback in a laboratory setting. Events are labeled Target and NonTarget, with trial intervals of 0-1.0 s. The recordings were rebuilt in lossless float32 BrainVision format using MOABB.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -28,16 +28,19 @@
       "term": "P300"
     },
     {
-      "term": "brain-computer interface"
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
       "term": "speller"
     },
     {
-      "term": "amyotrophic lateral sclerosis"
+      "term": "event-related potentials"
     },
     {
-      "term": "event-related potentials"
+      "term": "amyotrophic lateral sclerosis"
     }
   ],
   "related_identifiers": [
@@ -73,17 +76,19 @@
     "eeg"
   ],
   "sizes": [
-    "4.27 GB (1089 files)"
+    "5.85 GB (2177 files)"
   ],
   "formats": [
-    ".bdf",
     ".edf",
+    ".eeg",
     ".json",
     ".md",
     ".tsv",
     ".txt",
+    ".vhdr",
+    ".vmrk",
     ".yaml",
     ".yml"
   ],
-  "source_hash": "1128e2c2b1baa24e6ac0490d87136ab7fe9081162ad6c4e12efb2fdfaaa880da"
+  "source_hash": "253aab4ed975b94350877f9d6958a9eae61cd3ccd0eac896c3f4387207bf9ea3"
 }
